@@ -6,7 +6,7 @@ WORKDIR /app
 
 ENV PATH="/app/.venv/bin:$PATH"
 
-COPY pyproject.toml uv.lock .python-version ./
+COPY pyproject.toml uv.lock README.md ./
 
 RUN uv sync --locked
 

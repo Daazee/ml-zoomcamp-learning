@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: clothing-classifier
-        image: clothing-classifier:v1
+        image: clothing-classifier-for-kubernetes:v1
         imagePullPolicy: Never
         ports:
         - containerPort: 8080
